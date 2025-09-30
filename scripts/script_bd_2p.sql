@@ -582,4 +582,16 @@ UNLOCK TABLES;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
 -- Dump completed on 2025-09-26 15:47:30
-tbl_aplicacion
+-- tbl_aplicacion
+
+CREATE TABLE Peliculas (
+    idPeliculas INT PRIMARY KEY,
+    Nombre VARCHAR(45) NOT NULL,
+    Clasificacion VARCHAR(45),
+    Genero VARCHAR(45),
+    Subtitulado VARCHAR(45),
+    Idioma VARCHAR(45),
+    Precio int
+);
+
+
