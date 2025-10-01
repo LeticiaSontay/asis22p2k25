@@ -49,6 +49,9 @@
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="CapaControlador_Seguridad">
+      <HintPath>..\..\..\..\componentes\seguridad\prototipo_v1\CapaControlador_Seguridad\bin\Debug\CapaControlador_Seguridad.dll</HintPath>
+    </Reference>
     <Reference Include="Capa_Modelo_Navegador">
       <HintPath>..\CapaModeloNavegador\bin\Debug\Capa_Modelo_Navegador.dll</HintPath>
     </Reference>

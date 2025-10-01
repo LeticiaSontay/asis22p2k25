@@ -15,6 +15,7 @@ namespace Capa_Controlador_Navegador
     public class Cls_ControladorNavegador
     {
         Cls_SentenciasMYSQL sentencias = new Cls_SentenciasMYSQL();
+        CapaControlador_Seguridad.Controlador bitactora = new CapaControlador_Seguridad.Controlador();
         private Cls_DAOGenerico dao = new Cls_DAOGenerico();
 
         // ---------------------VALIDANDO ALIAS-----------------------------------------
@@ -177,6 +178,8 @@ namespace Capa_Controlador_Navegador
                 dao.InsertarDatos(SAlias, SValores);
 
                 MessageBox.Show("Datos insertados correctamente.");
+
+                bitactora.RegistrarAccion(1, 1, "Creacion", true);
             }
             catch (Exception ex)
             {
@@ -211,6 +214,7 @@ namespace Capa_Controlador_Navegador
 
                 dao.EliminarDatos(SAlias, pkValor); // llamada directa al DAO
                 MessageBox.Show("Registro eliminado correctamente.");
+                bitactora.RegistrarAccion(1, 1, "Eliminacion", true);
             }
             catch (Exception ex)
             {
@@ -253,6 +257,7 @@ namespace Capa_Controlador_Navegador
                 Cls_DAOGenerico dao = new Cls_DAOGenerico();
                 dao.ActualizarDatos(SAlias, SValores, pkValor);
                 MessageBox.Show("Registro actualizado correctamente.");
+                bitactora.RegistrarAccion(1, 1, "Actualizacion", true);
             }
             catch (Exception ex)
             {
