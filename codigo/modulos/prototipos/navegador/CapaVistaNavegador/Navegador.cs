@@ -292,7 +292,7 @@ namespace Capa_Vista_Navegador
         }
         private void Btn_ayuda_Click(object sender, EventArgs e)
         {
-
+            Help.ShowHelp(this, "AyudaRisko/AyudaRiskoAS2.chm", "MDI.html");
         }
         private void Btn_salir_Click_1(object sender, EventArgs e)
         {
