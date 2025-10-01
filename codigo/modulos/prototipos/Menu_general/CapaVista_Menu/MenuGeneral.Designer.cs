@@ -35,6 +35,7 @@ namespace CapaVista_Menu
             this.consultaBitacoraToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.identificacionAlumnoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.salirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.mantenimientoPeliculasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -54,6 +55,8 @@ namespace CapaVista_Menu
             // 
             // catalogosToolStripMenuItem
             // 
+            this.catalogosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mantenimientoPeliculasToolStripMenuItem});
             this.catalogosToolStripMenuItem.Name = "catalogosToolStripMenuItem";
             this.catalogosToolStripMenuItem.Size = new System.Drawing.Size(72, 20);
             this.catalogosToolStripMenuItem.Text = "Catalogos";
@@ -88,6 +91,13 @@ namespace CapaVista_Menu
             this.salirToolStripMenuItem.Text = "Salir";
             this.salirToolStripMenuItem.Click += new System.EventHandler(this.salirToolStripMenuItem_Click);
             // 
+            // mantenimientoPeliculasToolStripMenuItem
+            // 
+            this.mantenimientoPeliculasToolStripMenuItem.Name = "mantenimientoPeliculasToolStripMenuItem";
+            this.mantenimientoPeliculasToolStripMenuItem.Size = new System.Drawing.Size(205, 22);
+            this.mantenimientoPeliculasToolStripMenuItem.Text = "Mantenimiento Peliculas";
+            this.mantenimientoPeliculasToolStripMenuItem.Click += new System.EventHandler(this.mantenimientoPeliculasToolStripMenuItem_Click);
+            // 
             // MenuGeneral
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -96,7 +106,7 @@ namespace CapaVista_Menu
             this.Controls.Add(this.menuStrip1);
             this.IsMdiContainer = true;
             this.MainMenuStrip = this.menuStrip1;
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "MenuGeneral";
             this.Text = "MenuGeneral";
             this.menuStrip1.ResumeLayout(false);
@@ -114,5 +124,6 @@ namespace CapaVista_Menu
         private System.Windows.Forms.ToolStripMenuItem consultaBitacoraToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem identificacionAlumnoToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem salirToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem mantenimientoPeliculasToolStripMenuItem;
     }
 }

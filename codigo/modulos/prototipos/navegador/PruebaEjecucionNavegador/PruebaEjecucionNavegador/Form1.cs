@@ -22,25 +22,19 @@ namespace PruebaEjecucionNavegador
                 Alto = 200,
                 ColorFondo = Color.White,
                 TipoScrollBars = ScrollBars.Both,
-                Nombre = "dgv_empleados"
+                Nombre = "dgv_empleados",
+                PosY = 350
             };
             string[] columnas = {
-                        "empleados", 
-                        "codigo_empleado", 
-                        "nombre_completo", 
-                        "puesto", 
-                        "departamento",
-                        "estado"
-                        //"tbl_aplicacion",            
-                        //"Pk_Id_Aplicacion",
-                        //"Fk_Id_Reporte_Aplicacion",
-                        //"Cmp_Nombre_Aplicacion",
-                        //"Cmp_Descripcion_Aplicacion",
-                        //"Cmp_Estado_Aplicacion"
+                        "peliculas", 
+                        "idPeliculas",
+                        "Nombre", 
+                        "Clasificacion", 
+                        "Genero",
+                        "Subtitulado",
+                        "Idioma",
+                        "Precio"
                     };
-            //int id_aplicacion = 100;
-
-            //navegador1.IPkId_Aplicacion = id_aplicacion;
             navegador1.configurarDataGridView(config);
             navegador1.SNombreTabla = columnas[0];
             navegador1.SAlias = columnas;

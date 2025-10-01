@@ -37,5 +37,11 @@ namespace CapaVista_Menu
             Identificacion identificacion = new Identificacion();
             identificacion.ShowDialog();
         }
+
+        private void mantenimientoPeliculasToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Formulario formulario = new Formulario();
+            formulario.ShowDialog();
+        }
     }
 }
